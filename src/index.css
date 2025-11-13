@@ -1,0 +1,14 @@
+@import url("https://fonts.googleapis.com/css2?family=Domine:wght@400..700&display=swap");
+
+@import "tailwindcss";
+
+@plugin "daisyui" {
+  themes: light--default, dark--prefersdark, winter;
+}
+@import "tailwindcss";
+@plugin "daisyui";
+@plugin "daisyui/theme" {
+}
+* {
+  font-family: "Domine", serif;
+}
